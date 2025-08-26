@@ -86,11 +86,11 @@ export default function Mentorias() {
         {/* Título y Descripción */}
         <Box sx={{ textAlign: 'center', marginTop: '40px' }}>
           <SectionTitle
-            title="Mentoría 1a1 EfficientAI"
+            title="Mentoría 1a1 Brainstream"
             subtitle="Aprovecha el poder de la IA Generativa para transformar tu negocio"
           />
           <Typography variant="body1" paragraph sx={{ fontSize: '1.1rem', lineHeight: '1.8', fontWeight: 400 }}>
-            En EfficientAI, entendemos los desafíos que enfrentan las empresas y autónomos en el mundo digital actual.
+            En Brainstream, entendemos los desafíos que enfrentan las empresas y autónomos en el mundo digital actual.
             Nuestra Mentoría 1a1 está diseñada específicamente para ayudarte a automatizar tareas repetitivas, ahorrar
             tiempo valioso y enfocarte en lo que realmente importa: hacer crecer tu negocio.
           </Typography>
@@ -155,7 +155,7 @@ export default function Mentorias() {
             Transforma tu empresa con el poder de la IA por tan solo <strong>99€</strong> en un único pago.
           </Typography>
           <Typography variant="body1" paragraph sx={{ fontWeight: 400 }}>
-            Además, disfruta de un <strong>10% de descuento</strong> en futuros proyectos realizados por EfficientAI.
+            Además, disfruta de un <strong>10% de descuento</strong> en futuros proyectos realizados por Brainstream.
           </Typography>
           <CTAButton
             onClick={() =>

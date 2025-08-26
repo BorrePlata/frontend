@@ -11,7 +11,7 @@ export default function PrivacyPolicy() {
             Políticas de Privacidad
           </Typography>
           <Typography variant="body1" paragraph sx={{ fontWeight: 400, lineHeight: 1.8 }}>
-            En EfficientAI nos tomamos muy en serio la privacidad de tus datos. A continuación, te explicamos cómo
+            En Brainstream nos tomamos muy en serio la privacidad de tus datos. A continuación, te explicamos cómo
             recopilamos, usamos y protegemos tu información personal de acuerdo con el Reglamento General de Protección
             de Datos (GDPR).
           </Typography>
@@ -75,7 +75,7 @@ export default function PrivacyPolicy() {
             contactarnos a través de:
           </Typography>
           <ul>
-            <li><strong>Correo electrónico:</strong> contacto@efficientai.es</li>
+            <li><strong>Correo electrónico:</strong> contacto@brainstream.pro</li>
             <li><strong>Teléfono:</strong> +34 123 456 789</li>
             <li><strong>Dirección postal:</strong> Calle Principal, 123</li>
           </ul>

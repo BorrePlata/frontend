@@ -106,10 +106,10 @@ export default function Template() {
       {/* Sección de Información General */}
       <Box textAlign="center" padding="40px 0">
         <Typography variant="h4" gutterBottom sx={{ fontWeight: 700 }}>
-          Bienvenidos a EfficientAI
+          Bienvenidos a Brainstream
         </Typography>
         <Typography variant="body1" paragraph sx={{ fontWeight: 400, lineHeight: 1.8 }}>
-          En EfficientAI, estamos comprometidos con la transformación digital de las empresas. Nuestro equipo
+          En Brainstream, estamos comprometidos con la transformación digital de las empresas. Nuestro equipo
           multidisciplinario trabaja en el desarrollo de soluciones de inteligencia artificial que optimizan
           procesos y maximizan la eficiencia operativa.
         </Typography>

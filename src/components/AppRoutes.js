@@ -15,7 +15,6 @@ import UnderConstruction from '../pages/UnderConstruction';
 import Template from '../pages/Template';
 import Mentorias from '../pages/Mentorias';
 import PageTransition from './PageTransition';
-import CosmicMind from '../pages/CosmicMind';
 import PanelVisionario from '../pages/PanelVisionario';
 import PrivacyPolicy from '../pages/PrivacyPolicy';
 import SamuelPlata from '../components/SamuelPlata';
@@ -61,14 +60,6 @@ export default function AppRoutes({ setHideFooter }) {
           element={
             <ProtectedRoute>
               <PageTransition><PanelVisionario /></PageTransition>
-            </ProtectedRoute>
-          }
-        />
-        <Route
-          path="/cosmicmind"
-          element={
-            <ProtectedRoute>
-              <PageTransition><CosmicMind /></PageTransition>
             </ProtectedRoute>
           }
         />

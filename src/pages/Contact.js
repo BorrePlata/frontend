@@ -50,8 +50,8 @@ export default function Contact() {
           <Typography variant="body1">
             Dirección: C/ Estrella 2, 2ºB, 18210 Peligros, Granada
           </Typography>
-          <Typography variant="body1">Correo: info@efficientai.es</Typography>
-          <Typography variant="body1">Teléfono: +34 123 456 789</Typography>
+          <Typography variant="body1">Correo: info@brainstream.pro</Typography>
+          <Typography variant="body1">Teléfono: +525611680933</Typography>
         </Box>
 
         {/* Mapa */}

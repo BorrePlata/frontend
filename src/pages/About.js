@@ -68,14 +68,14 @@ export default function About() {
         {/* Slideshow - Presentación visual */}
         <Slideshow images={images} texts={texts} />
 
-        {/* Historia de EfficientAI */}
+        {/* Historia de Brainstream */}
         <Box textAlign="center" sx={{ padding: '40px 20px' }}>
-          <Typography variant="h4" gutterBottom>Sobre EfficientAI</Typography>
+          <Typography variant="h4" gutterBottom>Sobre Brainstream</Typography>
           <Typography variant="body1" paragraph>
-            En <strong>EfficientAI</strong>, no solo cruzamos fronteras geográficas, sino también las de la innovación tecnológica.
+            En <strong>Brainstream</strong>, no solo cruzamos fronteras geográficas, sino también las de la innovación tecnológica.
             Nacimos de una pasión compartida por revolucionar la eficiencia empresarial. <strong>Edu Pons</strong>, desde España, aporta su experiencia
             en inteligencia artificial generativa y estrategia comercial. <strong>Samuel Plata</strong>, desde México, contribuye con su especialización
-            en marketing y programación. En septiembre de 2024, unimos fuerzas para fundar EfficientAI, transformando la manera en que las empresas gestionan su tiempo y recursos.
+            en marketing y programación. En septiembre de 2024, unimos fuerzas para fundar Brainstream, transformando la manera en que las empresas gestionan su tiempo y recursos.
           </Typography>
         </Box>
 
@@ -92,7 +92,7 @@ export default function About() {
         >
           <Typography variant="h5" gutterBottom>Nuestra Visión</Typography>
           <Typography variant="body1" paragraph>
-            En <strong>EfficientAI</strong>, creemos en un futuro donde la inteligencia artificial no solo optimice procesos, sino que también impulse la creatividad y la
+            En <strong>Brainstream</strong>, creemos en un futuro donde la inteligencia artificial no solo optimice procesos, sino que también impulse la creatividad y la
             innovación humana. Nuestra misión es empoderar a las empresas para que adopten tecnologías avanzadas de manera accesible, ética y eficiente.
           </Typography>
         </Box>

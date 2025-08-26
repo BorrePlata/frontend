@@ -2,13 +2,13 @@
 import { createTheme } from '@mui/material/styles';
 
 const colors = {
-  primary: '#36186dff',           // Azul oscuro para fondo y secciones
-  secondary: '#b05ef4ff',         // Azul vibrante para botones y detalles
-  background: '#2e0744ff',        // Fondo oscuro principal
-  surface: '#320c5eff',           // Fondo para superficies elevadas
-  textPrimary: '#FFFFFF',       // Texto claro para contraste
-  textSecondary: '#B0B3F5',     // Texto en tonos pasteles para detalles
-  gradient: 'linear-gradient(135deg, #61178bff 30%, #ef5ef4ff 90%)', // Degradado suave para fondos y botones
+  primary: '#f6f1ffff',           // Azul oscuro para fondo y secciones
+  secondary: '#8c43c7ff',         // Azul vibrante para botones y detalles
+  background: '#f1f1f1ff',        // Fondo oscuro principal
+  surface: '#dadadaff',           // Fondo para superficies elevadas
+  textPrimary: '#1d1d1dff',       // Texto claro para contraste
+  textSecondary: '#cf0c9fff',     // Texto en tonos pasteles para detalles
+  gradient: 'linear-gradient(135deg, #bb86daff 30%, #ef5ef4ff 90%)', // Degradado suave para fondos y botones
 };
 
 // Crear un tema por defecto para acceder a las sombras por defecto de MUI

@@ -39,7 +39,7 @@ export default function Consultoria() {
             Consultoría en IA: Lleva tu negocio al siguiente nivel
           </Typography>
           <Typography variant="body1" paragraph sx={{ fontWeight: 400, lineHeight: 1.8 }}>
-            En EfficientAI, te ayudamos a identificar cómo la inteligencia artificial puede transformar y optimizar tu empresa.
+            En Brainstream, te ayudamos a identificar cómo la inteligencia artificial puede transformar y optimizar tu empresa.
             Creamos estrategias personalizadas que se adaptan a tus necesidades específicas para maximizar resultados.
           </Typography>
         </Box>

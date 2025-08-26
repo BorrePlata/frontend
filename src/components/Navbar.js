@@ -7,7 +7,7 @@ import { colors } from '../theme';
 import logo from '../assets/logo.png';
 
 const NavbarContainer = styled(AppBar)({
-  background: 'rgba(0, 0, 0, 0.8)', // Fondo semitransparente para visibilidad
+  background: 'rgba(247, 241, 241, 0.8)', // Fondo semitransparente para visibilidad
   color: colors.textPrimary,
   boxShadow: '0px 4px 8px rgba(0, 0, 0, 0.5)',
   position: 'fixed',
@@ -79,7 +79,7 @@ export default function Navbar() {
     { label: 'Mentorías', path: '/mentorias' },
     { label: 'Quiénes Somos', path: '/about' },
     { label: 'Contacto', path: '/contact' },
-    { label: 'CosmicMind', path: '/cosmicmind' },
+    //{ label: 'CosmicMind', path: '/cosmicmind' },
     //{ label: 'PanelVisionario', path: '/panelvisionario' },
     //{ label: 'Galería', path: '/gallery' },
     { label: 'Blog', path: '/blog' },
