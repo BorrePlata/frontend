@@ -19,6 +19,7 @@ import CosmicMind from '../pages/CosmicMind';
 import PanelVisionario from '../pages/PanelVisionario';
 import PrivacyPolicy from '../pages/PrivacyPolicy';
 import SamuelPlata from '../components/SamuelPlata';
+import EshmaPlata from '../components/EshmaPlata';
 import NotFound from '../pages/NotFound';
 import ProtectedRoute from '../components/ProtectedRoute'; // Importar el componente protegido
 import Register from '../pages/Register'; // Importa el componente
@@ -75,6 +76,7 @@ export default function AppRoutes({ setHideFooter }) {
         <Route path="/mentorias" element={<PageTransition><Mentorias /></PageTransition>} />
         <Route path="/privacypolicy" element={<PageTransition><PrivacyPolicy /></PageTransition>} />
         <Route path="/samuelplata" element={<PageTransition><SamuelPlata /></PageTransition>} />
+        <Route path="/eshmaplata" element={<PageTransition><EshmaPlata /></PageTransition>} />
         <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />
       </Routes>
     </AnimatePresence>

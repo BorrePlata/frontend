@@ -45,7 +45,7 @@ export default function ContactForm() {
     }
 
     // Construir el enlace mailto
-    const mailtoLink = `mailto:contacto@efficientai.es?subject=Contacto desde la web&body=${encodeURIComponent(
+    const mailtoLink = `mailto:contacto@brainstream.pro?subject=Contacto desde la web&body=${encodeURIComponent(
       `Empresa: ${formValues.company}\nTeléfono: ${formValues.phone}\nCorreo: ${formValues.email}\nMensaje: ${formValues.message}`
     )}`;
 
@@ -62,7 +62,7 @@ export default function ContactForm() {
   return (
     <Box textAlign="center" padding="40px 0">
       <Typography variant="h5" gutterBottom>
-        ¿Listo para conocer más sobre EfficientAI?
+        ¿Listo para conocer más sobre Brainstream?
       </Typography>
       <Typography variant="body1" paragraph>
         Contáctanos y descubre cómo podemos ser el socio tecnológico que tu

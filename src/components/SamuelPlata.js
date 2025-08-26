@@ -38,7 +38,7 @@ const IconButtonStyled = styled(IconButton)({
   backgroundColor: "transparent",
   color: "#FFFFFF",
   "&:hover": {
-    color: "#66ddd5",
+    color: "#cf66ddff",
   },
 });
 

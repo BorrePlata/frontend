@@ -29,7 +29,7 @@ header {
 /* Footer */
 footer {
   height: 60px; /* Altura fija del footer */
-  background-color: #1E2149;
+  background-color: #fa15ae;
   display: flex;
   align-items: center;
   justify-content: space-between;
